@@ -1,0 +1,27 @@
+{
+  "name": "data-integration",
+  "version": "1.1.0",
+  "private": true,
+  "workspaces": [
+    "app",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=app run dev",
+    "build:shared-ui": "npm --workspace=shared-ui run build",
+    "build:app": "npm --workspace=app run build",
+    "build": "npm run build:shared-ui && npm run build:app"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "autoprefixer": "^10.4.23",
+    "concurrently": "^9.1.0",
+    "tailwindcss": "^4.1.18"
+  },
+  "dependencies": {
+    "@fortawesome/free-solid-svg-icons": "^7.1.0",
+    "@fortawesome/react-fontawesome": "^3.1.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}
